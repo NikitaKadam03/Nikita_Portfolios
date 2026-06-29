@@ -1,8 +1,11 @@
 import { motion } from 'framer-motion'
 import { MapPin, Mail, ChevronDown } from 'lucide-react'
 import LinkedInIcon from './LinkedInIcon'
+import OptimizedImage from './OptimizedImage'
 import { personalInfo } from '../data/portfolioData'
 import { useTypingEffect } from '../hooks/useTypingEffect'
+
+const PROFILE_SIZES = '(max-width: 640px) 224px, (max-width: 1024px) 256px, 320px'
 
 export default function Hero() {
   const typedText = useTypingEffect(personalInfo.typingRoles)
@@ -145,13 +148,15 @@ export default function Hero() {
             />
             <div className="gradient-border relative rounded-full p-1">
               <div className="overflow-hidden rounded-full bg-[#111827] p-2">
-                <img
+                <OptimizedImage
                   src="/profile.jpg"
                   alt="Nikita Kadam - Software Engineer"
-                  className="h-56 w-56 rounded-full object-cover object-top sm:h-64 sm:w-64 lg:h-80 lg:w-80"
                   width={320}
                   height={320}
-                  loading="eager"
+                  sizes={PROFILE_SIZES}
+                  priority
+                  className="h-56 w-56 rounded-full object-cover object-top sm:h-64 sm:w-64 lg:h-80 lg:w-80"
+                  wrapperClassName="h-56 w-56 sm:h-64 sm:w-64 lg:h-80 lg:w-80"
                 />
               </div>
             </div>
@@ -169,7 +174,7 @@ export default function Hero() {
               className="glass absolute -top-2 -left-2 rounded-xl px-4 py-2 shadow-xl sm:-top-4 sm:-left-4"
             >
               <p className="text-xs font-medium text-gray-400">Experience</p>
-              <p className="text-sm font-bold gradient-text">3+ Years</p>
+              <p className="text-sm font-bold gradient-text">2.5+ Years</p>
             </motion.div>
           </div>
         </motion.div>

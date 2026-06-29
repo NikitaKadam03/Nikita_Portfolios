@@ -6,6 +6,9 @@ dist/
 dist-ssr/
 *.local
 
+# Generated optimized images (rebuilt on deploy)
+public/_optimized/
+
 # Environment variables
 .env
 .env.*

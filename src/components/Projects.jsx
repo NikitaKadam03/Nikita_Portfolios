@@ -3,7 +3,7 @@ import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion'
 import { ExternalLink, Globe, Layers, Sparkles } from 'lucide-react'
 import SectionHeading from './SectionHeading'
 import ScrollReveal from './ScrollReveal'
-import ProjectImage from './ProjectImage'
+import ProjectImage, { THUMBNAIL_SIZES } from './ProjectImage'
 import ProjectActionButtons from './ProjectActionButtons'
 import { projects, liveWebsites } from '../data/portfolioData'
 
@@ -170,14 +170,13 @@ function LiveDeploymentCard({ site, index }) {
     >
       <div className="relative h-32 overflow-hidden bg-gradient-to-br from-blue-600/10 to-cyan-600/10 sm:h-36">
         {site.previewImage ? (
-          <img
+          <ProjectImage
             src={site.previewImage}
             alt={`${site.name} deployment preview`}
             width={400}
             height={250}
-            loading="lazy"
-            decoding="async"
-            className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+            sizes={THUMBNAIL_SIZES}
+            className="h-full w-full"
           />
         ) : (
           <div className="flex h-full items-center justify-center">

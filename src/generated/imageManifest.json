@@ -1,0 +1,332 @@
+{
+  "/ERPExtrusion.png": {
+    "width": 2862,
+    "height": 1562,
+    "aspectRatio": 1.8322663252240716,
+    "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoQAAkABUB8JZQAAuDo7DGQAP6Z89MCwoOuL8m6hUb2qWomxkfxKCnu6iMmrg9DBsgAAA==",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/ERPExtrusion/ERPExtrusion-320.avif",
+        "480": "/_optimized/ERPExtrusion/ERPExtrusion-480.avif",
+        "640": "/_optimized/ERPExtrusion/ERPExtrusion-640.avif",
+        "800": "/_optimized/ERPExtrusion/ERPExtrusion-800.avif",
+        "1200": "/_optimized/ERPExtrusion/ERPExtrusion-1200.avif"
+      },
+      "webp": {
+        "320": "/_optimized/ERPExtrusion/ERPExtrusion-320.webp",
+        "480": "/_optimized/ERPExtrusion/ERPExtrusion-480.webp",
+        "640": "/_optimized/ERPExtrusion/ERPExtrusion-640.webp",
+        "800": "/_optimized/ERPExtrusion/ERPExtrusion-800.webp",
+        "1200": "/_optimized/ERPExtrusion/ERPExtrusion-1200.webp"
+      }
+    },
+    "fallback": "/_optimized/ERPExtrusion/ERPExtrusion-1200.webp",
+    "lcpSrc": "/_optimized/ERPExtrusion/ERPExtrusion-640.webp"
+  },
+  "/adminmerchantdashboard.png": {
+    "width": 2878,
+    "height": 1562,
+    "aspectRatio": 1.8425096030729833,
+    "placeholder": "data:image/webp;base64,UklGRigAAABXRUJQVlA4IBwAAAAwAQCdASoQAAkABUB8JaQAA3AA/vBhmtw2TWAA",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/adminmerchantdashboard/adminmerchantdashboard-320.avif",
+        "480": "/_optimized/adminmerchantdashboard/adminmerchantdashboard-480.avif",
+        "640": "/_optimized/adminmerchantdashboard/adminmerchantdashboard-640.avif",
+        "800": "/_optimized/adminmerchantdashboard/adminmerchantdashboard-800.avif",
+        "1200": "/_optimized/adminmerchantdashboard/adminmerchantdashboard-1200.avif"
+      },
+      "webp": {
+        "320": "/_optimized/adminmerchantdashboard/adminmerchantdashboard-320.webp",
+        "480": "/_optimized/adminmerchantdashboard/adminmerchantdashboard-480.webp",
+        "640": "/_optimized/adminmerchantdashboard/adminmerchantdashboard-640.webp",
+        "800": "/_optimized/adminmerchantdashboard/adminmerchantdashboard-800.webp",
+        "1200": "/_optimized/adminmerchantdashboard/adminmerchantdashboard-1200.webp"
+      }
+    },
+    "fallback": "/_optimized/adminmerchantdashboard/adminmerchantdashboard-1200.webp",
+    "lcpSrc": "/_optimized/adminmerchantdashboard/adminmerchantdashboard-640.webp"
+  },
+  "/cgaluminium.png": {
+    "width": 2876,
+    "height": 1516,
+    "aspectRatio": 1.8970976253298153,
+    "placeholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAQCdASoQAAgABUB8JaQAAuhP/lkQAPY+M426/1Adu6AT9z9W3WCZvXXgrgAA",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/cgaluminium/cgaluminium-320.avif",
+        "480": "/_optimized/cgaluminium/cgaluminium-480.avif",
+        "640": "/_optimized/cgaluminium/cgaluminium-640.avif",
+        "800": "/_optimized/cgaluminium/cgaluminium-800.avif",
+        "1200": "/_optimized/cgaluminium/cgaluminium-1200.avif"
+      },
+      "webp": {
+        "320": "/_optimized/cgaluminium/cgaluminium-320.webp",
+        "480": "/_optimized/cgaluminium/cgaluminium-480.webp",
+        "640": "/_optimized/cgaluminium/cgaluminium-640.webp",
+        "800": "/_optimized/cgaluminium/cgaluminium-800.webp",
+        "1200": "/_optimized/cgaluminium/cgaluminium-1200.webp"
+      }
+    },
+    "fallback": "/_optimized/cgaluminium/cgaluminium-1200.webp",
+    "lcpSrc": "/_optimized/cgaluminium/cgaluminium-640.webp"
+  },
+  "/chandanglass.png": {
+    "width": 2878,
+    "height": 1656,
+    "aspectRatio": 1.7379227053140096,
+    "placeholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAQCdASoQAAkABUB8JYwC7ADyjDmAAP5YOMJ19GKvMd3Hj9uCbbIrZrKsAAAA",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/chandanglass/chandanglass-320.avif",
+        "480": "/_optimized/chandanglass/chandanglass-480.avif",
+        "640": "/_optimized/chandanglass/chandanglass-640.avif",
+        "800": "/_optimized/chandanglass/chandanglass-800.avif",
+        "1200": "/_optimized/chandanglass/chandanglass-1200.avif"
+      },
+      "webp": {
+        "320": "/_optimized/chandanglass/chandanglass-320.webp",
+        "480": "/_optimized/chandanglass/chandanglass-480.webp",
+        "640": "/_optimized/chandanglass/chandanglass-640.webp",
+        "800": "/_optimized/chandanglass/chandanglass-800.webp",
+        "1200": "/_optimized/chandanglass/chandanglass-1200.webp"
+      }
+    },
+    "fallback": "/_optimized/chandanglass/chandanglass-1200.webp",
+    "lcpSrc": "/_optimized/chandanglass/chandanglass-640.webp"
+  },
+  "/galaluminium.png": {
+    "width": 2880,
+    "height": 1566,
+    "aspectRatio": 1.839080459770115,
+    "placeholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAkABUB8JQBOgCHcmVM3JAAA/plBkRFWJKfj+7jJ9Uo1WJhDGfoW0f6OPRDAsfl5Bh92fldsnUpAAAA=",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/galaluminium/galaluminium-320.avif",
+        "480": "/_optimized/galaluminium/galaluminium-480.avif",
+        "640": "/_optimized/galaluminium/galaluminium-640.avif",
+        "800": "/_optimized/galaluminium/galaluminium-800.avif",
+        "1200": "/_optimized/galaluminium/galaluminium-1200.avif"
+      },
+      "webp": {
+        "320": "/_optimized/galaluminium/galaluminium-320.webp",
+        "480": "/_optimized/galaluminium/galaluminium-480.webp",
+        "640": "/_optimized/galaluminium/galaluminium-640.webp",
+        "800": "/_optimized/galaluminium/galaluminium-800.webp",
+        "1200": "/_optimized/galaluminium/galaluminium-1200.webp"
+      }
+    },
+    "fallback": "/_optimized/galaluminium/galaluminium-1200.webp",
+    "lcpSrc": "/_optimized/galaluminium/galaluminium-640.webp"
+  },
+  "/galcoaluminium.png": {
+    "width": 2880,
+    "height": 1566,
+    "aspectRatio": 1.839080459770115,
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAkABUB8JQBOgCHgQ/u+acAA/Kd2GcxKNq2J/8e2gO0zvCUpGfgOnDqzCorW1WejdGAA",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/galcoaluminium/galcoaluminium-320.avif",
+        "480": "/_optimized/galcoaluminium/galcoaluminium-480.avif",
+        "640": "/_optimized/galcoaluminium/galcoaluminium-640.avif",
+        "800": "/_optimized/galcoaluminium/galcoaluminium-800.avif",
+        "1200": "/_optimized/galcoaluminium/galcoaluminium-1200.avif"
+      },
+      "webp": {
+        "320": "/_optimized/galcoaluminium/galcoaluminium-320.webp",
+        "480": "/_optimized/galcoaluminium/galcoaluminium-480.webp",
+        "640": "/_optimized/galcoaluminium/galcoaluminium-640.webp",
+        "800": "/_optimized/galcoaluminium/galcoaluminium-800.webp",
+        "1200": "/_optimized/galcoaluminium/galcoaluminium-1200.webp"
+      }
+    },
+    "fallback": "/_optimized/galcoaluminium/galcoaluminium-1200.webp",
+    "lcpSrc": "/_optimized/galcoaluminium/galcoaluminium-640.webp"
+  },
+  "/galimex.png": {
+    "width": 2880,
+    "height": 1564,
+    "aspectRatio": 1.8414322250639386,
+    "placeholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAkABUB8JQBOgCPgDbEU1F5AAP5sliYLeh9mv+73MfWl+uZbP/JUbjnY7Svfz0DKuuu4W9+oYcXUALWfgPQKVvKBgAAA",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/galimex/galimex-320.avif",
+        "480": "/_optimized/galimex/galimex-480.avif",
+        "640": "/_optimized/galimex/galimex-640.avif",
+        "800": "/_optimized/galimex/galimex-800.avif",
+        "1200": "/_optimized/galimex/galimex-1200.avif"
+      },
+      "webp": {
+        "320": "/_optimized/galimex/galimex-320.webp",
+        "480": "/_optimized/galimex/galimex-480.webp",
+        "640": "/_optimized/galimex/galimex-640.webp",
+        "800": "/_optimized/galimex/galimex-800.webp",
+        "1200": "/_optimized/galimex/galimex-1200.webp"
+      }
+    },
+    "fallback": "/_optimized/galimex/galimex-1200.webp",
+    "lcpSrc": "/_optimized/galimex/galimex-640.webp"
+  },
+  "/merchantwebapplication.png": {
+    "width": 2880,
+    "height": 1568,
+    "aspectRatio": 1.836734693877551,
+    "placeholder": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAQCdASoQAAkABUB8JZQAAuQOMt8AAP7vw26JK5S5sugKi2WoAAAA",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/merchantwebapplication/merchantwebapplication-320.avif",
+        "480": "/_optimized/merchantwebapplication/merchantwebapplication-480.avif",
+        "640": "/_optimized/merchantwebapplication/merchantwebapplication-640.avif",
+        "800": "/_optimized/merchantwebapplication/merchantwebapplication-800.avif",
+        "1200": "/_optimized/merchantwebapplication/merchantwebapplication-1200.avif"
+      },
+      "webp": {
+        "320": "/_optimized/merchantwebapplication/merchantwebapplication-320.webp",
+        "480": "/_optimized/merchantwebapplication/merchantwebapplication-480.webp",
+        "640": "/_optimized/merchantwebapplication/merchantwebapplication-640.webp",
+        "800": "/_optimized/merchantwebapplication/merchantwebapplication-800.webp",
+        "1200": "/_optimized/merchantwebapplication/merchantwebapplication-1200.webp"
+      }
+    },
+    "fallback": "/_optimized/merchantwebapplication/merchantwebapplication-1200.webp",
+    "lcpSrc": "/_optimized/merchantwebapplication/merchantwebapplication-640.webp"
+  },
+  "/omsoftware.png": {
+    "width": 2880,
+    "height": 1560,
+    "aspectRatio": 1.8461538461538463,
+    "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoQAAkABUB8JZQAAt0LkUoMEAD+4ZhdqN59+NXj1EcW16DfSMNOOykLcAfJz7rnH4AAAA==",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/omsoftware/omsoftware-320.avif",
+        "480": "/_optimized/omsoftware/omsoftware-480.avif",
+        "640": "/_optimized/omsoftware/omsoftware-640.avif",
+        "800": "/_optimized/omsoftware/omsoftware-800.avif",
+        "1200": "/_optimized/omsoftware/omsoftware-1200.avif"
+      },
+      "webp": {
+        "320": "/_optimized/omsoftware/omsoftware-320.webp",
+        "480": "/_optimized/omsoftware/omsoftware-480.webp",
+        "640": "/_optimized/omsoftware/omsoftware-640.webp",
+        "800": "/_optimized/omsoftware/omsoftware-800.webp",
+        "1200": "/_optimized/omsoftware/omsoftware-1200.webp"
+      }
+    },
+    "fallback": "/_optimized/omsoftware/omsoftware-1200.webp",
+    "lcpSrc": "/_optimized/omsoftware/omsoftware-640.webp"
+  },
+  "/prachicomp.png": {
+    "width": 2880,
+    "height": 1562,
+    "aspectRatio": 1.8437900128040974,
+    "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoQAAkABUB8JZQAAuY8sdi4AP2bLoerFDaov9rJ/dSab14UdV3pO6RMbR7e7mKpuU8y8oBAAAA=",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/prachicomp/prachicomp-320.avif",
+        "480": "/_optimized/prachicomp/prachicomp-480.avif",
+        "640": "/_optimized/prachicomp/prachicomp-640.avif",
+        "800": "/_optimized/prachicomp/prachicomp-800.avif",
+        "1200": "/_optimized/prachicomp/prachicomp-1200.avif"
+      },
+      "webp": {
+        "320": "/_optimized/prachicomp/prachicomp-320.webp",
+        "480": "/_optimized/prachicomp/prachicomp-480.webp",
+        "640": "/_optimized/prachicomp/prachicomp-640.webp",
+        "800": "/_optimized/prachicomp/prachicomp-800.webp",
+        "1200": "/_optimized/prachicomp/prachicomp-1200.webp"
+      }
+    },
+    "fallback": "/_optimized/prachicomp/prachicomp-1200.webp",
+    "lcpSrc": "/_optimized/prachicomp/prachicomp-640.webp"
+  },
+  "/profile.jpg": {
+    "width": 768,
+    "height": 1024,
+    "aspectRatio": 0.75,
+    "placeholder": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABQBACdASoQABUAPzmGulOvKKWisAgB4CcJQBdgA9jvtoeDRgY5vTkakL4AAP7nPy+FSJrQFA1pwaraE8B/z7KJStO7o6PTwIRURz26ztW1jh9gdG0cM6LvyyGzy22RtNWlC/J3euvKMYP/BVSCRplAAAA=",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/profile/profile-320.avif",
+        "480": "/_optimized/profile/profile-480.avif",
+        "640": "/_optimized/profile/profile-640.avif"
+      },
+      "webp": {
+        "320": "/_optimized/profile/profile-320.webp",
+        "480": "/_optimized/profile/profile-480.webp",
+        "640": "/_optimized/profile/profile-640.webp"
+      }
+    },
+    "fallback": "/_optimized/profile/profile-640.webp",
+    "lcpSrc": "/_optimized/profile/profile-640.webp"
+  },
+  "/skypayadmin.png": {
+    "width": 1024,
+    "height": 555,
+    "aspectRatio": 1.845045045045045,
+    "placeholder": "data:image/webp;base64,UklGRigAAABXRUJQVlA4IBwAAAAwAQCdASoQAAkABUB8JaQAA3AA/vBhmtw2TWAA",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/skypayadmin/skypayadmin-320.avif",
+        "480": "/_optimized/skypayadmin/skypayadmin-480.avif",
+        "640": "/_optimized/skypayadmin/skypayadmin-640.avif",
+        "800": "/_optimized/skypayadmin/skypayadmin-800.avif"
+      },
+      "webp": {
+        "320": "/_optimized/skypayadmin/skypayadmin-320.webp",
+        "480": "/_optimized/skypayadmin/skypayadmin-480.webp",
+        "640": "/_optimized/skypayadmin/skypayadmin-640.webp",
+        "800": "/_optimized/skypayadmin/skypayadmin-800.webp"
+      }
+    },
+    "fallback": "/_optimized/skypayadmin/skypayadmin-800.webp",
+    "lcpSrc": "/_optimized/skypayadmin/skypayadmin-640.webp"
+  },
+  "/spandan.png": {
+    "width": 2872,
+    "height": 1650,
+    "aspectRatio": 1.7406060606060607,
+    "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAABwAQCdASoQAAkABUB8JQAAXEzSAAD+6JIbCanXWHbTf45AA+cmOAr9Ms3WyDLjle7b0LCjH055G2AAAAA=",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/spandan/spandan-320.avif",
+        "480": "/_optimized/spandan/spandan-480.avif",
+        "640": "/_optimized/spandan/spandan-640.avif",
+        "800": "/_optimized/spandan/spandan-800.avif",
+        "1200": "/_optimized/spandan/spandan-1200.avif"
+      },
+      "webp": {
+        "320": "/_optimized/spandan/spandan-320.webp",
+        "480": "/_optimized/spandan/spandan-480.webp",
+        "640": "/_optimized/spandan/spandan-640.webp",
+        "800": "/_optimized/spandan/spandan-800.webp",
+        "1200": "/_optimized/spandan/spandan-1200.webp"
+      }
+    },
+    "fallback": "/_optimized/spandan/spandan-1200.webp",
+    "lcpSrc": "/_optimized/spandan/spandan-640.webp"
+  },
+  "/vardhmanpolyfilms.png": {
+    "width": 2880,
+    "height": 1566,
+    "aspectRatio": 1.839080459770115,
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAkABUB8JaAAAuuUb0hPAAD98GQFIn4me6mwOjutqiTqzx+sOYNPWYlbMdZNVmmR8JAA",
+    "sources": {
+      "avif": {
+        "320": "/_optimized/vardhmanpolyfilms/vardhmanpolyfilms-320.avif",
+        "480": "/_optimized/vardhmanpolyfilms/vardhmanpolyfilms-480.avif",
+        "640": "/_optimized/vardhmanpolyfilms/vardhmanpolyfilms-640.avif",
+        "800": "/_optimized/vardhmanpolyfilms/vardhmanpolyfilms-800.avif",
+        "1200": "/_optimized/vardhmanpolyfilms/vardhmanpolyfilms-1200.avif"
+      },
+      "webp": {
+        "320": "/_optimized/vardhmanpolyfilms/vardhmanpolyfilms-320.webp",
+        "480": "/_optimized/vardhmanpolyfilms/vardhmanpolyfilms-480.webp",
+        "640": "/_optimized/vardhmanpolyfilms/vardhmanpolyfilms-640.webp",
+        "800": "/_optimized/vardhmanpolyfilms/vardhmanpolyfilms-800.webp",
+        "1200": "/_optimized/vardhmanpolyfilms/vardhmanpolyfilms-1200.webp"
+      }
+    },
+    "fallback": "/_optimized/vardhmanpolyfilms/vardhmanpolyfilms-1200.webp",
+    "lcpSrc": "/_optimized/vardhmanpolyfilms/vardhmanpolyfilms-640.webp"
+  }
+}
